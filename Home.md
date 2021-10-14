@@ -18,7 +18,7 @@ Bocina
 
 # Desarrollo 
 1. Declaramos las variables que vamos a utilizar, tomamos como base el código de la práctica pasada. 
-2. 2.	Utilizamos las dos funciones ya mencionadas en la practica pasada que son: _tocar_nota_ y _silencio_, junto con la configuración del _Timer 0_.
+2. Utilizamos las dos funciones ya mencionadas en la practica pasada que son: _tocar_nota_ y _silencio_, junto con la configuración del _Timer 0_.
 3. En esta parte creamos una cadena con las notas de la melodía que escogimos con su factor correspondiente. 
 4. Utilizamos este ciclo _for_ para ir leyendo las 44 notas, lo primero que valora es ver si es nota o silencio, una vez teniendo ese dato, se multiplica por la variable _vel_, la velocidad se ve en el _switch _en donde pregunta si presionaste el botón RB0 el cual decide la velocidad de la melodía. 
 (imagen 4)
@@ -32,6 +32,7 @@ Para definir la velocidades de reproducción hicimos uso del registro T2CON que 
 
 2.	Presenta el diagrama de flujo del programa desarrollado
  
-## Adjuntos a reportar
-1. Escribir su reporte en github e incluir un video demostrativo con la operación de la práctica
+# Video Final
+En el siguiente video se muestra la demostración de forma física.
+**https://youtube.com/shorts/zvnBjVFp8_o?feature=share**
 
