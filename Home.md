@@ -22,7 +22,7 @@ Bocina
 3. En esta parte creamos una cadena con las notas de la melodía que escogimos con su factor correspondiente. 
 4. Utilizamos este ciclo _for_ para ir leyendo las 44 notas, lo primero que valora es ver si es nota o silencio, una vez teniendo ese dato, se multiplica por la variable _vel_, la velocidad se ve en el _switch _en donde pregunta si presionaste el botón RB0 el cual decide la velocidad de la melodía. 
 (imagen 4)
-En esta parte es en donde pregunta si es _silencio _o _tocar_nota _para poder entrar multiplicar la variable _vel _por el factor. 
+En esta parte es en donde pregunta si es _silencio_ o _tocar_nota_  para poder entrar multiplicar la variable _vel_ por el factor. 
 (imagen 4.1)
 5. Igualmente hicimos la prueba de nuestro código en Proteus.
  
