@@ -15,12 +15,13 @@ Material
 Protoboard
 PIC18F4550
 Bocina
+# Materiales
 
 # Desarrollo 
 1. Declaramos las variables que vamos a utilizar, tomamos como base el código de la práctica pasada. 
 2. Utilizamos las dos funciones ya mencionadas en la practica pasada que son: _tocar_nota_ y _silencio_, junto con la configuración del _Timer 0_.
 3. En esta parte creamos una cadena con las notas de la melodía que escogimos con su factor correspondiente. 
-4. Utilizamos este ciclo _for_ para ir leyendo las 44 notas, lo primero que valora es ver si es nota o silencio, una vez teniendo ese dato, se multiplica por la variable _vel_, la velocidad se ve en el _switch _en donde pregunta si presionaste el botón RB0 el cual decide la velocidad de la melodía. 
+4. Utilizamos este ciclo _for_ para ir leyendo las 44 notas, lo primero que valora es ver si es nota o silencio, una vez teniendo ese dato, se multiplica por la variable _vel_, la velocidad se ve en el _switch_ en donde pregunta si presionaste el botón RB0 el cual decide la velocidad de la melodía. 
 (imagen 4)
 En esta parte es en donde pregunta si es _silencio_ o _tocar_nota_  para poder entrar multiplicar la variable _vel_ por el factor. 
 (imagen 4.1)
