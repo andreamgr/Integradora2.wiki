@@ -1,6 +1,6 @@
 
 # Práctica integradora 2
-Velocidad de reproducción
+**VELOCIDAD DE REPRODUCCIÓN**
  
 # Descripción 
 Con la ayuda del programa desarrollado en la práctica 4, el equipo deberá implementar 3 velocidades de reproducción de su melodía, para cada una de las tres canciones almacenadas:
