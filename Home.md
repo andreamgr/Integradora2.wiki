@@ -10,7 +10,7 @@ media
 rápida
  
 ## Objetivo
-Evaluar los conocimientos adquiridos en las 3 pr´acticas previas
+Evaluar los conocimientos adquiridos en las 3 prácticas previas
 Material
 Protoboard
 PIC18F4550
